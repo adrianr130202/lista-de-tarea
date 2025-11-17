@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Tareas</title>
+
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main>
+        <div id="todo-container">
+
+            <h1>Lista de Tareas</h1>
+
+            <div id="todo-form">
+                <input  type="text"  id="input-box" placeholder="Agregar Tarea" />
+                <button id="input-button">  +  </button>
+            </div>
+
+          
+            <p id="form-error" class="form-error">
+                * Este campo no puede estar vacío
+            </p>
+
+            <ul>
+                <li>
+                    <span>Comprar pan</span>
+
+                    <button class="delete-btn">✖</button>
+
+                    <label class="check">
+                        <input type="checkbox" />
+                    </label>
+                </li>
+
+                <li>
+                    <span>Sacar al perro</span>
+
+                    <button class="delete-btn">✖</button>
+
+                    <label class="check">
+                        <input type="checkbox" />
+                    </label>
+                </li>
+
+                <li class="completed">
+                    <span>Limpiar el cuarto</span>
+
+                    <button class="delete-btn">✖</button>
+
+                    <label class="check">
+                        <input type="checkbox" checked />
+                    </label>
+                </li>
+                   <li>
+                    <span>Ir al supermercado hfjskskskkkjsjshhdhdshjhsh</span>
+
+                    <button class="delete-btn">✖</button>
+
+                    <label class="check">
+                        <input type="checkbox" />
+                    </label>
+                </li>
+                <h3>Lista Tarea</h3>
+                 <ul id="list container">
+                 <hr/>
+                 <div class="counter-container">
+                 <div id="task-counters">
+                  Completadas:   <span id="completed-counter">1</span> / incompletas: <span id="uncompleted-counter">3 </span>
+            </ul>
+
+        </div>
+    </main>
+</body>
+</html>
